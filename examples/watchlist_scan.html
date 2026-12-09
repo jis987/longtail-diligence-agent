@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long-Tail Token Due-Diligence Agent — watchlist scan</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#111113;color:#eeeef0;
+margin:0;padding:24px;line-height:1.5}
+main{max-width:960px;margin:0 auto}
+.banner{background:#5c3d00;border:1px solid #f5d90a;color:#ffeeb0;
+padding:12px 16px;border-radius:8px;margin-bottom:16px;font-weight:600}
+.card{background:#1c1c1f;border:1px solid #2e2e33;border-radius:12px;
+padding:20px;margin:20px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border-bottom:1px solid #2e2e33;padding:8px;text-align:left}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:12px;margin:16px 0}
+.grid div{background:#232327;border-radius:8px;padding:12px}
+.grid span{display:block;color:#b0b0b8;font-size:12px}
+.meta{color:#b0b0b8;font-size:14px;word-break:break-all}
+.flags{list-style:none;padding:0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;
+margin-right:8px}
+footer{color:#b0b0b8;font-size:13px;margin-top:24px}
+</style></head><body><main>
+<h1>Long-Tail Token Due-Diligence Agent</h1>
+<div class="banner">⚠️ SYNTHETIC DEMO DATA — generated fixture values for development only. Not real market data.</div>
+<p>Autonomous watchlist scan of Solana long-tail tokens: peer-multiple
+valuation, rule-based risk flags, and alerts — every number traceable
+to its source.</p>
+<table><tr><th>Rank</th><th>Token</th><th>Implied / actual mcap</th>
+<th>Risk</th><th>Composite</th><th>Alerts</th></tr>
+<tr><td>1</td><td><strong>Synthetic Clean Token</strong> (CLEAN)</td><td>2.98x</td><td>0/100</td><td>100.0</td><td>implied market cap 3.0x actual with risk 0/100 — worth a closer look</td></tr><tr><td>2</td><td><strong>Synthetic Demo Token</strong> (DEMO)</td><td>1.69x</td><td>24/100</td><td>65.8</td><td>implied market cap 1.7x actual with risk 24/100 — worth a closer look</td></tr><tr><td>3</td><td><strong>Synthetic Risky Token</strong> (RISK)</td><td>0.20x</td><td>100/100</td><td>-60.0</td><td>red flag: Mint authority active; red flag: Holder concentration; trades at 4.9x peer-implied market cap</td></tr></table>
+
+<section class="card">
+  <h2>Synthetic Clean Token (CLEAN)</h2>
+  <p class="meta">solana · <code>SYNTHETIC2222222222222222222222222222222222</code><br>
+  Source: SYNTHETIC fixture (development only, not market data) · fetched: fixture</p>
+  <div class="grid">
+    <div><span>Market cap</span><strong>$2,500,000</strong></div>
+    <div><span>FDV</span><strong>$3,000,000</strong></div>
+    <div><span>Pool liquidity</span><strong>$600,000</strong></div>
+    <div><span>24h volume</span><strong>$500,000</strong></div>
+    <div><span>Risk score</span><strong>0/100</strong></div>
+    <div><span>Composite</span><strong>100.0</strong></div>
+  </div>
+  <h3>Peer-multiple valuation</h3>
+  <table><tr><th>Multiple</th><th>Token</th><th>Peer median</th>
+  <th>Peers</th><th>Implied market cap</th><th>Reading</th></tr>
+  <tr><td>market cap / liquidity</td><td>4.17</td><td>16.50</td><td>4</td><td>$9,900,000</td><td>below peers</td></tr><tr><td>turnover (24h volume / market cap)</td><td>0.20</td><td>0.10</td><td>4</td><td>$5,000,000</td><td>below peers</td></tr></table>
+  <h3>Risk flags</h3>
+  <ul class="flags"><li><span class="dot" style="background:#30a46c"></span><strong>Mint authority renounced</strong></li><li><span class="dot" style="background:#30a46c"></span><strong>Freeze authority renounced</strong></li><li><span class="dot" style="background:#30a46c"></span><strong>Holder concentration</strong> — top 10 wallets hold 18%</li><li><span class="dot" style="background:#30a46c"></span><strong>Liquidity</strong> — $600,000 in pools</li><li><span class="dot" style="background:#30a46c"></span><strong>FDV / market cap</strong> — 1.2x</li><li><span class="dot" style="background:#30a46c"></span><strong>Pool age</strong> — 180 days</li></ul>
+</section>
+<section class="card">
+  <h2>Synthetic Demo Token (DEMO)</h2>
+  <p class="meta">solana · <code>SYNTHETIC0000000000000000000000000000000000</code><br>
+  Source: SYNTHETIC fixture (development only, not market data) · fetched: fixture</p>
+  <div class="grid">
+    <div><span>Market cap</span><strong>$4,200,000</strong></div>
+    <div><span>FDV</span><strong>$21,000,000</strong></div>
+    <div><span>Pool liquidity</span><strong>$350,000</strong></div>
+    <div><span>24h volume</span><strong>$840,000</strong></div>
+    <div><span>Risk score</span><strong>24/100</strong></div>
+    <div><span>Composite</span><strong>65.8</strong></div>
+  </div>
+  <h3>Peer-multiple valuation</h3>
+  <table><tr><th>Multiple</th><th>Token</th><th>Peer median</th>
+  <th>Peers</th><th>Implied market cap</th><th>Reading</th></tr>
+  <tr><td>market cap / liquidity</td><td>12.00</td><td>16.50</td><td>4</td><td>$5,775,000</td><td>in line</td></tr><tr><td>turnover (24h volume / market cap)</td><td>0.20</td><td>0.10</td><td>4</td><td>$8,400,000</td><td>below peers</td></tr></table>
+  <h3>Risk flags</h3>
+  <ul class="flags"><li><span class="dot" style="background:#30a46c"></span><strong>Mint authority renounced</strong></li><li><span class="dot" style="background:#f76b15"></span><strong>Freeze authority active</strong> — holder accounts can be frozen</li><li><span class="dot" style="background:#f76b15"></span><strong>Holder concentration</strong> — top 10 wallets hold 38% (&gt;30%)</li><li><span class="dot" style="background:#30a46c"></span><strong>Liquidity</strong> — $350,000 in pools</li><li><span class="dot" style="background:#30a46c"></span><strong>FDV / market cap</strong> — 5.0x</li><li><span class="dot" style="background:#30a46c"></span><strong>Pool age</strong> — 45 days</li></ul>
+</section>
+<section class="card">
+  <h2>Synthetic Risky Token (RISK)</h2>
+  <p class="meta">solana · <code>SYNTHETIC1111111111111111111111111111111111</code><br>
+  Source: SYNTHETIC fixture (development only, not market data) · fetched: fixture</p>
+  <div class="grid">
+    <div><span>Market cap</span><strong>$9,000,000</strong></div>
+    <div><span>FDV</span><strong>$90,000,000</strong></div>
+    <div><span>Pool liquidity</span><strong>$40,000</strong></div>
+    <div><span>24h volume</span><strong>$300,000</strong></div>
+    <div><span>Risk score</span><strong>100/100</strong></div>
+    <div><span>Composite</span><strong>-60.0</strong></div>
+  </div>
+  <h3>Peer-multiple valuation</h3>
+  <table><tr><th>Multiple</th><th>Token</th><th>Peer median</th>
+  <th>Peers</th><th>Implied market cap</th><th>Reading</th></tr>
+  <tr><td>market cap / liquidity</td><td>225.00</td><td>16.50</td><td>4</td><td>$660,000</td><td>above peers</td></tr><tr><td>turnover (24h volume / market cap)</td><td>0.03</td><td>0.10</td><td>4</td><td>$3,000,000</td><td>above peers</td></tr></table>
+  <h3>Risk flags</h3>
+  <ul class="flags"><li><span class="dot" style="background:#e5484d"></span><strong>Mint authority active</strong> — supply can still be inflated by the authority</li><li><span class="dot" style="background:#f76b15"></span><strong>Freeze authority active</strong> — holder accounts can be frozen</li><li><span class="dot" style="background:#e5484d"></span><strong>Holder concentration</strong> — top 10 wallets hold 72% (&gt;50%)</li><li><span class="dot" style="background:#f76b15"></span><strong>Thin liquidity</strong> — $40,000 in pools (&lt;$100k)</li><li><span class="dot" style="background:#f76b15"></span><strong>FDV / market cap</strong> — 10.0x — most supply not yet circulating</li><li><span class="dot" style="background:#f76b15"></span><strong>Very new pool</strong> — 2 days old (&lt;7)</li></ul>
+</section>
+<footer>Data by CoinGecko API (live mode). Composite = peer-multiple
+opportunity (50 at par, ±40 per doubling/halving of implied vs actual
+market cap) minus 0.6 × risk score. A screening heuristic, not a
+prediction. Automated research aid, not financial advice.</footer>
+</main></body></html>
