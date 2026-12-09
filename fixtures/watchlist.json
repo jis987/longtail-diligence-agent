@@ -1,0 +1,155 @@
+[
+ {
+  "address": "SYNTHETIC0000000000000000000000000000000000",
+  "category": "synthetic-demo",
+  "fdv_usd": 21000000,
+  "fetched_at": "fixture",
+  "freeze_authority_active": true,
+  "liquidity_usd": 350000,
+  "market_cap_usd": 4200000,
+  "mint_authority_active": false,
+  "name": "Synthetic Demo Token",
+  "network": "solana",
+  "peers": [
+   {
+    "address": "SYNTHETIC-PEER-1",
+    "liquidity_usd": 400000,
+    "market_cap_usd": 6000000,
+    "name": "Synthetic Peer 1",
+    "symbol": "P1",
+    "volume_24h_usd": 600000
+   },
+   {
+    "address": "SYNTHETIC-PEER-2",
+    "liquidity_usd": 300000,
+    "market_cap_usd": 3000000,
+    "name": "Synthetic Peer 2",
+    "symbol": "P2",
+    "volume_24h_usd": 450000
+   },
+   {
+    "address": "SYNTHETIC-PEER-3",
+    "liquidity_usd": 500000,
+    "market_cap_usd": 9000000,
+    "name": "Synthetic Peer 3",
+    "symbol": "P3",
+    "volume_24h_usd": 900000
+   },
+   {
+    "address": "SYNTHETIC-PEER-4",
+    "liquidity_usd": 250000,
+    "market_cap_usd": 5000000,
+    "name": "Synthetic Peer 4",
+    "symbol": "P4",
+    "volume_24h_usd": 250000
+   }
+  ],
+  "pool_age_days": 45,
+  "price_usd": 0.0042,
+  "symbol": "DEMO",
+  "top10_holder_share": 0.38,
+  "volume_24h_usd": 840000
+ },
+ {
+  "address": "SYNTHETIC1111111111111111111111111111111111",
+  "category": "synthetic-demo",
+  "fdv_usd": 90000000,
+  "fetched_at": "fixture",
+  "freeze_authority_active": true,
+  "liquidity_usd": 40000,
+  "market_cap_usd": 9000000,
+  "mint_authority_active": true,
+  "name": "Synthetic Risky Token",
+  "network": "solana",
+  "peers": [
+   {
+    "address": "SYNTHETIC-PEER-1",
+    "liquidity_usd": 400000,
+    "market_cap_usd": 6000000,
+    "name": "Synthetic Peer 1",
+    "symbol": "P1",
+    "volume_24h_usd": 600000
+   },
+   {
+    "address": "SYNTHETIC-PEER-2",
+    "liquidity_usd": 300000,
+    "market_cap_usd": 3000000,
+    "name": "Synthetic Peer 2",
+    "symbol": "P2",
+    "volume_24h_usd": 450000
+   },
+   {
+    "address": "SYNTHETIC-PEER-3",
+    "liquidity_usd": 500000,
+    "market_cap_usd": 9000000,
+    "name": "Synthetic Peer 3",
+    "symbol": "P3",
+    "volume_24h_usd": 900000
+   },
+   {
+    "address": "SYNTHETIC-PEER-4",
+    "liquidity_usd": 250000,
+    "market_cap_usd": 5000000,
+    "name": "Synthetic Peer 4",
+    "symbol": "P4",
+    "volume_24h_usd": 250000
+   }
+  ],
+  "pool_age_days": 2,
+  "price_usd": 0.09,
+  "symbol": "RISK",
+  "top10_holder_share": 0.72,
+  "volume_24h_usd": 300000
+ },
+ {
+  "address": "SYNTHETIC2222222222222222222222222222222222",
+  "category": "synthetic-demo",
+  "fdv_usd": 3000000,
+  "fetched_at": "fixture",
+  "freeze_authority_active": false,
+  "liquidity_usd": 600000,
+  "market_cap_usd": 2500000,
+  "mint_authority_active": false,
+  "name": "Synthetic Clean Token",
+  "network": "solana",
+  "peers": [
+   {
+    "address": "SYNTHETIC-PEER-1",
+    "liquidity_usd": 400000,
+    "market_cap_usd": 6000000,
+    "name": "Synthetic Peer 1",
+    "symbol": "P1",
+    "volume_24h_usd": 600000
+   },
+   {
+    "address": "SYNTHETIC-PEER-2",
+    "liquidity_usd": 300000,
+    "market_cap_usd": 3000000,
+    "name": "Synthetic Peer 2",
+    "symbol": "P2",
+    "volume_24h_usd": 450000
+   },
+   {
+    "address": "SYNTHETIC-PEER-3",
+    "liquidity_usd": 500000,
+    "market_cap_usd": 9000000,
+    "name": "Synthetic Peer 3",
+    "symbol": "P3",
+    "volume_24h_usd": 900000
+   },
+   {
+    "address": "SYNTHETIC-PEER-4",
+    "liquidity_usd": 250000,
+    "market_cap_usd": 5000000,
+    "name": "Synthetic Peer 4",
+    "symbol": "P4",
+    "volume_24h_usd": 250000
+   }
+  ],
+  "pool_age_days": 180,
+  "price_usd": 0.025,
+  "symbol": "CLEAN",
+  "top10_holder_share": 0.18,
+  "volume_24h_usd": 500000
+ }
+]
