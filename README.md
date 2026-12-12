@@ -89,5 +89,10 @@ trade or move funds.
 
 ![Watchlist scan (synthetic demo data)](examples/watchlist_scan.png)
 
-Synthetic-demo screenshot above; live screenshots follow after
-live-data verification with a real Analyst key.
+![Due-diligence memo (synthetic demo data)](examples/memo_demo.png)
+
+![Agent flow: address in, sourced memo out](examples/agent_flow.png)
+
+Synthetic-demo screenshots above (all data slides labelled
+"SYNTHETIC DEMO DATA"); live screenshots follow after live-data
+verification with a real Analyst key.
