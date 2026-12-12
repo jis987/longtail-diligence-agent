@@ -108,9 +108,11 @@ trade or move funds.
       mapping against actual responses, refresh screenshots (and, if time
       allows, re-cut the demo with verified live data, still labelled with
       its source). Never demo live numbers before this check passes.
-- [ ] **Re-check CoinGecko regional eligibility** (China was not on the
-      Excluded Countries List at the 2026-12-05/08/09 checks) right before
-      submitting.
+- [x] **Re-check CoinGecko regional eligibility** — re-checked
+      2026-12-12: China is still not on the Excluded Countries List
+      (support.coingecko.com, 23 countries + 3 UA regions). One final
+      glance right before submitting, since the list can change
+      without notice.
 - [ ] **User: upload `examples/demo.mp4`** to YouTube/Loom and paste the
       link into the submission.
 - [ ] **Final submit on Superteam (AI Agents track)** by
