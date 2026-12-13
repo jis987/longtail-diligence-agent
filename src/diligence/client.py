@@ -59,20 +59,35 @@ def load_watchlist(path: str | Path) -> list[TokenSnapshot]:
 
 
 class CoinGeckoClient:
-    BASE = "https://pro-api.coingecko.com/api/v3"
+    # plan="pro" (default): paid/Analyst key on pro-api with the
+    # x-cg-pro-api-key header. plan="demo": free Demo key on
+    # api.coingecko.com with x-cg-demo-api-key. The token, token-info
+    # and simple-price endpoints exist on both; pools-by-category is
+    # Analyst-and-above, so Demo mode skips the peer set instead of
+    # failing (checked against the Demo endpoint overview 2026-12-13).
+    BASES = {"pro": "https://pro-api.coingecko.com/api/v3",
+             "demo": "https://api.coingecko.com/api/v3"}
+    HEADERS = {"pro": "x-cg-pro-api-key", "demo": "x-cg-demo-api-key"}
 
-    def __init__(self, api_key: str | None = None, peer_limit: int = 8):
+    def __init__(self, api_key: str | None = None, peer_limit: int = 8,
+                 plan: str | None = None):
         self.api_key = api_key or os.environ.get("COINGECKO_API_KEY", "")
         if not self.api_key:
             raise RuntimeError(
                 "COINGECKO_API_KEY is not set; copy .env.example to .env "
                 "and fill in your own key (never commit it).")
+        self.plan = (plan or os.environ.get("COINGECKO_API_PLAN")
+                     or "pro").lower()
+        if self.plan not in self.BASES:
+            raise RuntimeError(
+                f"COINGECKO_API_PLAN must be 'pro' or 'demo', "
+                f"got {self.plan!r}.")
         self.peer_limit = peer_limit
 
     def _get(self, path: str) -> dict:
         req = urllib.request.Request(
-            self.BASE + path,
-            headers={"x-cg-pro-api-key": self.api_key,
+            self.BASES[self.plan] + path,
+            headers={self.HEADERS[self.plan]: self.api_key,
                      "accept": "application/json"})
         with urllib.request.urlopen(req, timeout=30) as resp:
             return json.loads(resp.read())
@@ -102,7 +117,9 @@ class CoinGeckoClient:
             self._enrich_info(token, addr)
         except Exception:
             token.source += "; token-info unavailable"
-        if token.category:
+        if token.category and self.plan == "demo":
+            token.source += "; peer set unavailable (Demo plan)"
+        elif token.category:
             try:
                 token.peers = self._fetch_peers(token)
             except Exception:
