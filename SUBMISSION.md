@@ -99,15 +99,19 @@ trade or move funds.
       (Privy email-code or Google; wallet login is disabled) and complete
       the talent profile (real name matching ID, country: China, skills;
       social link: GitHub `jis987` — no X account needed for the profile).
-- [ ] **User: Tally API-key claim form** for the free CoinGecko Analyst
-      key — **hard deadline 2026-12-12 23:59 UTC**
-      (2026-12-13 07:59 Beijing). The form requires the Superteam profile
-      URL, so signup must come first.
-- [ ] **Live verification with the real Analyst key** once it arrives by
-      email: run the agent on real Solana addresses, verify endpoint/field
-      mapping against actual responses, refresh screenshots (and, if time
-      allows, re-cut the demo with verified live data, still labelled with
-      its source). Never demo live numbers before this check passes.
+- [x] **Tally API-key claim form** for the free CoinGecko Analyst key —
+      hard deadline was **2026-12-12 23:59 UTC** (2026-12-13 07:59
+      Beijing) and has passed with no profile/key-claim confirmation
+      recorded. Claiming that key is not an eligibility requirement;
+      the fallback below replaces it.
+- [ ] **Live verification with a real CoinGecko key**: with an Analyst
+      key, run the agent on real Solana addresses and verify
+      endpoint/field mapping against actual responses. With only a free
+      Demo key (`COINGECKO_API_PLAN=demo`), the Analyst-only peer set is
+      explicitly skipped as unavailable — never fabricated — and the
+      memo says so. Refresh screenshots after verification (and, if time
+      allows, re-cut the demo with verified live data, still labelled
+      with its source). Never demo live numbers before this check passes.
 - [x] **Re-check CoinGecko regional eligibility** — re-checked
       2026-12-12: China is still not on the Excluded Countries List
       (support.coingecko.com, 23 countries + 3 UA regions). One final
