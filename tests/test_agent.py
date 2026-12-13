@@ -114,6 +114,27 @@ class LiveClientParsingTest(unittest.TestCase):
         self.assertEqual(token.peers, [])
         self.assertIn("token-info unavailable", token.source)
 
+    def test_demo_plan_skips_analyst_only_peers(self):
+        from diligence.client import CoinGeckoClient
+        client = CoinGeckoClient(api_key="test-key-not-real", plan="demo")
+        self.assertEqual(client.BASES[client.plan],
+                         "https://api.coingecko.com/api/v3")
+        self.assertEqual(client.HEADERS[client.plan], "x-cg-demo-api-key")
+        calls = []
+
+        def fake_get(path):
+            calls.append(path)
+            if path.endswith("/info"):
+                return {"data": {"attributes": {
+                    "gt_category_ids": ["pump-fun"]}}}
+            return {"data": {"attributes": {"symbol": "AAA", "name": "Alpha"}}}
+
+        client._get = fake_get
+        token = client.fetch_token("AAA")
+        self.assertEqual(token.peers, [])
+        self.assertIn("peer set unavailable (Demo plan)", token.source)
+        self.assertFalse(any("/categories/" in c for c in calls))
+
 
 class TestWatchlistAgent(unittest.TestCase):
     def setUp(self):
